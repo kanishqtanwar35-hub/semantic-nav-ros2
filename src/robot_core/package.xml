@@ -8,7 +8,7 @@
     semantic landmark maps and a velocity safety governor. Contains no ROS
     imports so every algorithm is unit-testable without starting a ROS graph.
   </description>
-  <maintainer email="kanishqtanwar35@gmail.com">Kanishq Tanwar</maintainer>
+  <maintainer email="237257496+kanishqtanwar35-hub@users.noreply.github.com">Kanishq Tanwar</maintainer>
   <license>MIT</license>
 
   <!-- Deliberately no rclpy dependency. This package is the "fat library"

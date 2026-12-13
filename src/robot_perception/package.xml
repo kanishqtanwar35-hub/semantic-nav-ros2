@@ -9,7 +9,7 @@
     and the map. The detector is a swappable backend and no ML dependency is
     required to build, test or run the package.
   </description>
-  <maintainer email="kanishqtanwar35@gmail.com">Kanishq Tanwar</maintainer>
+  <maintainer email="237257496+kanishqtanwar35-hub@users.noreply.github.com">Kanishq Tanwar</maintainer>
   <license>MIT</license>
 
   <depend>robot_core</depend>

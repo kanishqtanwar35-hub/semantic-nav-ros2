@@ -14,7 +14,7 @@ setup(
     install_requires=["setuptools"],
     zip_safe=True,
     maintainer="Kanishq Tanwar",
-    maintainer_email="kanishqtanwar35@gmail.com",
+    maintainer_email="237257496+kanishqtanwar35-hub@users.noreply.github.com",
     description="Natural-language semantic navigation for ROS 2 / Nav2.",
     license="MIT",
     tests_require=["pytest"],

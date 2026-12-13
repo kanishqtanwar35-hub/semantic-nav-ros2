@@ -9,7 +9,7 @@
     an allowlist, and drives Nav2. The language model is optional: the rule
     parser handles core commands offline.
   </description>
-  <maintainer email="kanishqtanwar35@gmail.com">Kanishq Tanwar</maintainer>
+  <maintainer email="237257496+kanishqtanwar35-hub@users.noreply.github.com">Kanishq Tanwar</maintainer>
   <license>MIT</license>
 
   <depend>robot_core</depend>

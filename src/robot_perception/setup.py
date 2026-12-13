@@ -14,7 +14,7 @@ setup(
     install_requires=["setuptools"],
     zip_safe=True,
     maintainer="Kanishq Tanwar",
-    maintainer_email="kanishqtanwar35@gmail.com",
+    maintainer_email="237257496+kanishqtanwar35-hub@users.noreply.github.com",
     description="Vision to semantic landmarks, with a swappable detector backend.",
     license="MIT",
     tests_require=["pytest"],
